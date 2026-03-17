@@ -12,7 +12,7 @@ Here, you will see:
 4. **Settings Gear:** Click the `⚙️` icon at the bottom right to open the full Options Dashboard where you can manage your site lists.
 
 > [!NOTE]
->💡 Quick Tip:** Changing the toggle state in the popup will instantly update your Blacklist/Whitelist in the background. You don't need to open the Options page just to add the current site!
+>💡 **Quick Tip:** Changing the toggle state in the popup will instantly update your Blacklist/Whitelist in the background. You don't need to open the Options page just to add the current site!
 
 ---
 
